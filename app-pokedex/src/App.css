@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+    background-image: url("./assets/fundo.png");
+  background-size: cover;       
+  background-position: center;  
+  background-repeat: no-repeat; 
+  color:yellow;
+  font-family: 'Audiowide', sans-serif;
+  text-shadow: 
+    2px 2px 0 #000, 
+    -2px 2px 0 #000,
+    2px -2px 0 #000,
+    -2px -2px 0 #000;
+}
+
+h1 {
+  font-size: 32px;
+  color: #ffcc00; 
+  text-shadow: 
+    2px 2px 0 #000, 
+    -2px 2px 0 #000,
+    2px -2px 0 #000,
+    -2px -2px 0 #000;
+}
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.searchBox {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  margin-right: 10px;
+  border-radius: 8px;
+  border: 1px solid black;
+}
+
+button {
+  padding: 10px 15px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: green;
+  color: yellow;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 1px solid black;
+  text-shadow: 
+    2px 2px 0 #000, 
+    -2px 2px 0 #000,
+    2px -2px 0 #000,
+    -2px -2px 0 #000;
+}
+
+button:hover {
+  background-color: black;
+  transform: scale(1.25);
+}
+
+.card {
+  background-color: green;
+  border-radius: 15px;
+  padding: 20px;
+  width: 300px;
+  margin: 0 auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border: 5px solid black;
+}
+
+.images {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+.images img {
+  width: 120px;
+  background-color: #f2f2f2;
+  border-radius: 10px;
+  padding: 10px;
+
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+  transition: 0.3s;
+  
+}
+
+.images img:hover {
+  transform: scale(1.15);
+  background-color: black;
+  border: 1px solid yellow;
+}   
+
